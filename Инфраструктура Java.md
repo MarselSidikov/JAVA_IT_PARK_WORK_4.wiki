@@ -31,3 +31,10 @@ java.exe и javac.exe - они входят в JDK (JRE(- JVM) + Java SDK(наб
 * CTRL + / - комментарий блока
 
 [KEYS](https://resources.jetbrains.com/storage/products/intellij-idea/docs/IntelliJIDEA_ReferenceCard.pdf)
+
+
+# Значения по умолчанию
+* для int -> 0
+* для double -> 0.0
+* для boolean -> false
+* для всех ссылочных -> null
